@@ -1,0 +1,17 @@
+retrieval:
+  max_pages: 3
+  chunk_size: 500
+  chunk_overlap: 50
+
+embedding:
+  text_model: "text-embedding-3-large"
+  image_model: "gpt-4o"  # We'll use GPT-4o's vision for image understanding
+
+generation:
+  model: "gpt-4o"
+  max_tokens: 1000
+  temperature: 0.3
+
+web:
+  use_selenium: true  # Set false for static sites
+  timeout: 10

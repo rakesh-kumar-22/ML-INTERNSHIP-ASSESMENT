@@ -1,0 +1,2 @@
+# This file ensures the cache directory exists in git
+# The cache directory is used for storing downloaded images during processing
